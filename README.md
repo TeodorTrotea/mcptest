@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides build and development tools for AI assistants. This server enables AI agents to run build commands, tests, linting, and manage dependencies in development projects.
 
+<a href="https://glama.ai/mcp/servers/@TeodorTrotea/mcptest">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@TeodorTrotea/mcptest/badge" alt="Build Server MCP server" />
+</a>
+
 ## Features
 
 - **Build Management**: Run build commands with customizable parameters
